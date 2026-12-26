@@ -322,6 +322,14 @@ window.venderPresas = function(){
   ventas.push(venta);
   guardarInventario();
   guardarVentas();
+  try {
+    const ventasGuardadas = JSON.parse(localStorage.getItem('ventas') || '[]');
+    if(ventasGuardadas.some(v => v.idVenta === venta.idVenta)){
+      alert('Registro con éxito');
+    }
+  } catch(error) {
+    console.error('Error verificando el registro de la venta', error);
+  }
   lineasVenta = [];
   renderLineasVenta();
   document.getElementById('clienteInput').value = '';

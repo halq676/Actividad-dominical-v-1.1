@@ -1,4 +1,4 @@
-const CACHE_NAME = 'venta-dominical-v1.0.2';
+const CACHE_NAME = 'venta-dominical-v1.0.3';
 
 const urlsToCache = [
   '/Actividad-dominical-v-1.1/',
